@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>Мамлакатҳои араб</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 10px;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: #f5f5f5;
+        }
+
+        .title {
+            max-width: 500px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+        }
+
+        .question {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 15px 0 10px;
+        }
+
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .btn, .btn2 {
+            flex: 1 1 45%;
+            padding: 12px;
+            background-color: gold;
+            border-radius: 8px;
+            font-size: 18px;
+            border: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover, .btn2:hover {
+            cursor: pointer;
+            transform: scale(1.03);
+        }
+
+        /* 📱 Адаптация для маленьких экранов */
+        @media (max-width: 480px) {
+            .title {
+                font-size: 20px;
+            }
+
+            .question {
+                font-size: 18px;
+            }
+
+            .btn, .btn2 {
+                flex: 1 1 100%;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="title">Тестҳо дар бораи мамлакатҳои араб</div>
+
+    <div class="container">
+
+        <div class="question">1) Мамлакатҳои араби ишғолкардаи туркҳо аз ҳамдигар бо чи фарқ медоштанд?</div>
+        <div class="grid">
+            <button class="btn">a) Бо забонҳояш</button>
+            <button class="btn">b) Бо урфу одат</button>
+            <button class="btn2">c) Аз рӯйи рушди иқтисодию иҷтимоии худ</button>
+        </div>
+
+        <div class="question">2) Яман соли чандум аз зери асорати мустамликавии Усмониён озод шуд?</div>
+        <div class="grid">
+            <button class="btn">a) соли 1764</button>
+            <button class="btn">b) соли 1665</button>
+            <button class="btn2">c) соли 1645</button>
+            <button class="btn">d) соли 1675</button>
+        </div>
+
+        <div class="question">3) Соли чандум аҳолии Қоҳира ба муқобили режими туркию мамлукӣ шӯриш бардошт?</div>
+        <div class="grid">
+            <button class="btn">a) соли 1685</button>
+            <button class="btn">b) соли 1785</button>
+            <button class="btn">c) соли 1783</button>
+            <button class="btn2">d) соли 1795</button>
+        </div>
+
+        <div class="question">4) Бейи аз ҳама пуриқтидори мамлукҳо дар кадом шаҳр қароргоҳ дошт?</div>
+        <div class="grid">
+            <button class="btn">a) дар Димишқ</button>
+            <button class="btn">b) дар Бағдод</button>
+            <button class="btn">c) дар Балх</button>
+            <button class="btn2">d) дар Қоҳира</button>
+        </div>
+
+    </div>
+
+    <script>
+        const correctbtns = document.querySelectorAll(".btn2");
+        correctbtns.forEach(btn => {
+            btn.addEventListener("click", () => {
+                btn.style.backgroundColor = "green";
+            });
+        });
+
+        const wrongbtns = document.querySelectorAll(".btn");
+        wrongbtns.forEach(btn => {
+            btn.addEventListener("click", () => {
+                btn.style.backgroundColor = "red";
+            });
+        });
+    </script>
+
+</body>
+</html>
